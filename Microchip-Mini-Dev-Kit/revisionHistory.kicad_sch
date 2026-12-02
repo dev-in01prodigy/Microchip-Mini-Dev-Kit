@@ -1,0 +1,419 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f9c15a45-0ea1-4870-90b1-c314e42fb14b")
+	(paper "A4")
+	(title_block
+		(title "Microchip-Mini-Dev-Kit")
+		(date "2026-12-02")
+		(rev "0.0.0.0")
+		(company "Prodigy Electronics Ltd")
+		(comment 1 "Revision History")
+	)
+	(lib_symbols)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 50.8 50.8)
+		(row_heights 10.16 10.16 10.16 10.16 10.16 10.16 10.16 10.16 10.16 10.16
+			10.16
+		)
+		(uuid "4ca8de2d-c0c1-465f-9a02-ef5f135b95f4")
+		(cells
+			(table_cell "Date"
+				(exclude_from_sim no)
+				(at 53.975 29.21 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.508)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "683ee83c-496d-4b94-a008-70b92b421069")
+			)
+			(table_cell "Changes"
+				(exclude_from_sim no)
+				(at 104.775 29.21 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.508)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "a446b3e3-de87-4f2d-89e6-a162fc564f85")
+			)
+			(table_cell "02-Dec-2026"
+				(exclude_from_sim no)
+				(at 53.975 39.37 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "d7102f41-aea4-42ea-9575-b2397ffa95bf")
+			)
+			(table_cell "Project Creation"
+				(exclude_from_sim no)
+				(at 104.775 39.37 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "fcf830f6-1f8a-4331-a2ff-5c772e6c911e")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 49.53 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "923cd1a1-f3d9-421b-8d37-69c95678fdc3")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 49.53 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "66bc0b66-9566-41f0-b86a-47b9fdb919cd")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 59.69 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "f9d4d197-9854-49d1-a811-646c15a0d42c")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 59.69 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "771189aa-4318-4e1a-9fcb-35ceea3fa077")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 69.85 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "70dec68d-2dad-476c-be48-8a25f2397bde")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 69.85 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "588447ed-a8b7-454e-867b-8ad651e0c57c")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 80.01 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "ccc60f47-effb-4d29-ad3e-35176a5bf93f")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 80.01 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "8936cfd5-89fa-4731-bb15-3921013e42ed")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 90.17 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "8fafbccf-dddc-4973-a133-88287ab2e063")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 90.17 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "a59f93e9-ba26-4d5f-9486-b40d2ec0ab46")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 100.33 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "3f44a15c-fed8-4781-bb66-3b4b1b0443f7")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 100.33 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "b54e2340-e306-4713-ad52-0a66f2e680b6")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 110.49 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "d3353c0f-98be-4808-a605-52bd1e3ea31e")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 110.49 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "da13784f-59a4-4684-9dd6-0b8b9afab6c5")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 120.65 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "a3bbbc10-3308-445b-a976-dca8243d795a")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 120.65 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "582848f7-4de4-457d-8884-ecd3a6859d94")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 53.975 130.81 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "348d65fd-ae72-4fe3-ad72-9c0aaaa71637")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 104.775 130.81 0)
+				(size 50.8 10.16)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+					)
+					(justify left top)
+				)
+				(uuid "1d159074-918f-4dc1-9dc9-b523d68e74ce")
+			)
+		)
+	)
+)

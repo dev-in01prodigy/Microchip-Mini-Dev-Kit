@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7c445fa1-a61e-476b-ae06-92e80d7f0c07")
+	(paper "A4")
+	(title_block
+		(title "Microchip-Mini-Dev-Kit")
+		(date "2026-12-02")
+		(rev "0.0.0.0")
+		(company "Prodigy Electronics Ltd")
+	)
+	(lib_symbols)
+)
