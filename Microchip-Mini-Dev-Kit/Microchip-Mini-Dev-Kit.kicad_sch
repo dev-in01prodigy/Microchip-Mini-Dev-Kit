@@ -9,6 +9,7 @@
 		(date "2026-12-02")
 		(rev "0.0.0.0")
 		(company "Prodigy Electronics Ltd")
+		(comment 1 "Project Servitor")
 	)
 	(lib_symbols)
 	(table
