@@ -72,6 +72,7 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [],
       "meta": {
+        "filename": "board_design_settings.json",
         "version": 2
       },
       "rule_severities": {
@@ -142,7 +143,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.025,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -504,9 +505,66 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2147483647,
+        "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Allegro_Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DP_TXRX",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "W12mil",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -518,7 +576,500 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18195015"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18195012"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "PB8"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RF ANT"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_6"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_7"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_8"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_9"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18195019"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18196285"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SPI1_MISO"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SPI1_SCK"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SPI1_NSS"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SWO"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "INT1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18173133"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "ADC1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "PB14"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18172890"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "NRST"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "BOOT0"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "UART1_RX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "PA1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "PA0"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "UART1_TX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18141853"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_DR1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18141579"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_LED_1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RLY4_NC"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_DR3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18141316"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RLY3_NC"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_BUZZ_DR"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_LED_2"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_BUZ_COM"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_LED_3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RLY2_NC"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_DR2"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VDD_24"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RLY1_NC"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_LED_COM"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_BUZ"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18140202"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18168344"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18168325"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18168307"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VDD_3.3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18136936"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "JDI"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SWCLK"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SWDIO"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139530"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139650"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VCC_24"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139675"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139713"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139608"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139534"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139777"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18139536"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18143734"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18143760"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18143736"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18143762"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "PC2"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VR_PA"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "BIAS_LP"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "BIAS_HP"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RTC_BAT"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SW_CTL"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VDDPA"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VDDRF_1V55"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "LP_UART1_RX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "LP_UART1_TX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_GPIO_3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EX_GPIO_1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SPI2_CLK"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18173541"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "N18173538"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "INT2"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "I2C2_SCL"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "I2C2_SDA"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SPI1_MOSI"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_86"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_87"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SIL_O/P_LED_00"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "VCC_3V3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SIL_O/P_LED_02"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SIL_O/P_LED_01"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "I/P_ANTI_TAMPERING_READER"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "SIL_O/P_BUZZER"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_BUZZ"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_3"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_2"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "EXT_LED_1"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "5.0V"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "UART2_RX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "UART2_TX"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RS232_FROM_SMART_CARD"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "RS232_TO_SMART_CARD"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_104"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_105"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_106"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_107"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_108"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_109"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_110"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_111"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_112"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_113"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_114"
+      },
+      {
+        "netclass": "Allegro_Default",
+        "pattern": "Net_115"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "VDD_24"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "VDD_3.3"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "VCC_24"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "VCC_3V3"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "5.0V"
+      },
+      {
+        "netclass": "W12mil",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "DP_TXRX",
+        "pattern": "UART2_RX"
+      },
+      {
+        "netclass": "DP_TXRX",
+        "pattern": "UART2_TX"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
