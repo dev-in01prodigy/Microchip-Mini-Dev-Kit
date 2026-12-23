@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Microchip-Mini-Dev-Kit")
-		(date "2026-12-02")
+		(date "2026-12-23")
 		(rev "0.0.0.0")
 		(company "Prodigy Electronics Ltd")
 		(comment 1 "Imp")

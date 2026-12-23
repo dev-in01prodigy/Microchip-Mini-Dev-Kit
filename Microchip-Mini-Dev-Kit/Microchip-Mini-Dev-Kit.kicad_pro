@@ -1075,7 +1075,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../Rev2Schematics/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -1227,6 +1227,10 @@
     [
       "8ffd5741-fb45-4b27-82cd-85c80f324b69",
       "03_Block_Diagram"
+    ],
+    [
+      "8bdf827a-8219-4c41-b8e7-0fbf83370589",
+      "04_Peripherals"
     ]
   ],
   "text_variables": {},
